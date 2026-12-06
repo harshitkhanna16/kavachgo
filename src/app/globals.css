@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@keyframes kavach-pulse {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.85;
+  }
+  70% {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+}
+
+.kavach-pulse-ring {
+  animation: kavach-pulse 1.4s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+
+.kavach-pulse-ring-delayed {
+  animation: kavach-pulse 1.4s cubic-bezier(0.24, 0, 0.38, 1) 0.45s infinite;
+}
+

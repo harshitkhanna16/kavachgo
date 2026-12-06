@@ -1,0 +1,20 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "outDir": ".test-dist",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "isolatedModules": false
+  },
+  "include": [
+    "src/lib/**/*.ts",
+    "src/app/api/**/*.ts",
+    "src/data/workers.ts",
+    "src/types/**/*.ts",
+    "tests/**/*.ts"
+  ]
+}
+

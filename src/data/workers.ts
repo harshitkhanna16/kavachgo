@@ -1,0 +1,105 @@
+import type { WorkerProfile } from "@/types/kavach";
+
+export const PRESET_WORKERS: WorkerProfile[] = [
+  {
+    id: "w_ramesh",
+    name: "Ramesh Kumar",
+    platform: "Swiggy",
+    phoneMasked: "+91 98450 •••42",
+    upiId: "ramesh.kumar@okicici",
+    cityId: "bengaluru",
+    zoneId: "koramangala",
+    defaultLanguage: "en",
+    hasActivePolicy: true,
+    policyName: "Kavach Weekly Shield",
+    weeklyPriceInr: 29,
+    dailyPayoutInr: 500,
+    policyValidUntil: "Sun, 6 Dec",
+  },
+  {
+    id: "w_priya",
+    name: "Priya S.",
+    platform: "Zomato",
+    phoneMasked: "+91 94440 •••18",
+    upiId: "priya.delivery@oksbi",
+    cityId: "chennai",
+    zoneId: "t_nagar",
+    defaultLanguage: "ta",
+    hasActivePolicy: true,
+    policyName: "Kavach Weekly Shield",
+    weeklyPriceInr: 29,
+    dailyPayoutInr: 500,
+    policyValidUntil: "Sun, 6 Dec",
+  },
+  {
+    id: "w_imran",
+    name: "Imran Khan",
+    platform: "Uber",
+    phoneMasked: "+91 98110 •••73",
+    upiId: "imran.rides@paytm",
+    cityId: "delhi",
+    zoneId: "connaught_place",
+    defaultLanguage: "hi",
+    hasActivePolicy: true,
+    policyName: "Kavach Weekly Shield",
+    weeklyPriceInr: 29,
+    dailyPayoutInr: 500,
+    policyValidUntil: "Sun, 6 Dec",
+  },
+  {
+    id: "w_suresh",
+    name: "Suresh Patil",
+    platform: "Rapido",
+    phoneMasked: "+91 98201 •••65",
+    upiId: "suresh.patil@ybl",
+    cityId: "mumbai",
+    zoneId: "andheri_east",
+    defaultLanguage: "mr",
+    hasActivePolicy: true,
+    policyName: "Kavach Weekly Shield",
+    weeklyPriceInr: 29,
+    dailyPayoutInr: 500,
+    policyValidUntil: "Sun, 6 Dec",
+  },
+  {
+    id: "w_karthik",
+    name: "Karthik R.",
+    platform: "Swiggy",
+    phoneMasked: "+91 99001 •••91",
+    upiId: "karthik.r@okaxis",
+    cityId: "bengaluru",
+    zoneId: "indiranagar",
+    defaultLanguage: "kn",
+    hasActivePolicy: false,
+    policyName: "Kavach Weekly Shield",
+    weeklyPriceInr: 29,
+    dailyPayoutInr: 500,
+    policyValidUntil: "Inactive",
+  },
+];
+
+export const SAMPLE_QUERIES = [
+  {
+    label: "Heavy rain eligibility",
+    text: "Heavy rainfall has stopped my deliveries today. Am I eligible for compensation?",
+  },
+  {
+    label: "Hinglish rain claim",
+    text: "aaj barish bahut hai, claim kar do",
+  },
+  {
+    label: "Ambiguous Bangalore",
+    text: "Check heavy rain in Bangalore",
+  },
+  {
+    label: "Buy ₹29 weekly plan",
+    text: "I want to buy the ₹29 weekly plan",
+  },
+];
+
+export const NOISY_TRANSCRIPTS = [
+  { text: "uhh... [traffic horn] ...bzz... shh...", confidence: 0.24 },
+  { text: "...krr... [bike engine] ...vroom...", confidence: 0.17 },
+  { text: "[wind noise] ...mm... uh...", confidence: 0.29 },
+];
+
